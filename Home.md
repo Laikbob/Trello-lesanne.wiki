@@ -1,2 +1,2 @@
 Welcome to the Trello-lesanne wiki!
-Projekti eesmärk: Arendada tarkvara, mis optimeerib linnaliiklust, reguleerides valgusfooride ajastust reaalajas ning kasutades andureid ja kaameraid ummikute vähendamiseks.
+Projekti eesmärk
