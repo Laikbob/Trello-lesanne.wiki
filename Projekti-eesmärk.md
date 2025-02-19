@@ -1,0 +1,1 @@
+Arendada tarkvara, mis optimeerib linnaliiklust, reguleerides valgusfooride ajastust reaalajas ning kasutades andureid ja kaameraid ummikute vähendamiseks.
