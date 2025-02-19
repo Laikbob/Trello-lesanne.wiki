@@ -2,4 +2,4 @@
 * [Backend](https://github.com/Laikbob/Trello-lesanne/wiki/Backend)
 * [Andmebaas](https://github.com/Laikbob/Trello-lesanne/wiki/Andmebaas)
 * [Riistvaraline integratsioon](https://github.com/Laikbob/Trello-lesanne/wiki/Riistvaraline-integratsioon)
-[Home](https://github.com/Laikbob/Trello-lesanne/wiki)
+* [Home](https://github.com/Laikbob/Trello-lesanne/wiki)
