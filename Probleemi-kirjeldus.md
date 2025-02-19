@@ -1,1 +1,0 @@
-Linnaliiklus on tihti ummistunud, mis põhjustab hilinemisi ja tarbetuid saasteaineid. Oluline on leida lahendus, et vähendada ummikuid ja aidata elanikke liikumisvabaduse taastamisel.
