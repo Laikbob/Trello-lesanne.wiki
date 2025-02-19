@@ -1,2 +1,2 @@
-PostgreSQL, mille abil salvestatakse kõik liiklusandmed ja ajaloolised andmed.
+PostgreSQL on võimas avatud lähtekoodiga andmebaasisüsteem, mis sobib suurepäraselt liiklusandmete ja ajalooliste andmete salvestamiseks, sest see pakub mitmeid funktsioone, nagu andmete turvalisus, kõrgendatud jõudlus, ulatuslik tugi ruumilistele andmetele ja tugev töötlusvõimekus suurte andmemahtude puhul.
 [Home](https://github.com/Laikbob/Trello-lesanne/wiki)
