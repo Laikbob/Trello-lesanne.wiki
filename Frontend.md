@@ -1,0 +1,1 @@
+React, et arendada interaktiivne kasutajaliides, mis kuvab liiklusolude ja valgustuse seisundi.
