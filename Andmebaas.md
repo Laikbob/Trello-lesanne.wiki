@@ -1,0 +1,1 @@
+PostgreSQL, mille abil salvestatakse kõik liiklusandmed ja ajaloolised andmed.
