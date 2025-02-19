@@ -2,4 +2,4 @@ Welcome to the Trello-lesanne wiki!
 * [Projekti eesmärk](https://github.com/Laikbob/Trello-lesanne/wiki/Projekti-eesm%C3%A4rk)
 * [Probleemi kirjeldus](https://github.com/Laikbob/Trello-lesanne/wiki/Probleemi-kirjeldus)
 * [Lahenduse kirjeldus](https://github.com/Laikbob/Trello-lesanne/wiki/Lahenduse-kirjeldus)
-* [Arhitektuur]
+* [Arhitektuur](https://github.com/Laikbob/Trello-lesanne/wiki/Arhitektuur)
