@@ -1,2 +1,2 @@
-MQTT protokoll andurite ja kaamerate ühendamiseks, et koguda reaalajas liiklusandmeid.
+MQTT (Message Queuing Telemetry Transport) on kergekaaluline, avatud lähtekoodiga sõnumside protokoll, mis on mõeldud ressursside piiratud seadmete ja võrkude jaoks, nagu andurid ja kaamerad, ning on ideaalne lahendus reaalajas liiklusandmete kogumiseks. MQTT töötab "publish-subscribe" mudelil, kus andurid ja kaamerad (seadmed) saadavad teavet serverile (brokerile), mille kaudu muud süsteemid (näiteks analüüsivõimekusega serverid või rakendused) saavad andmetele juurde pääseda.
 [Home](https://github.com/Laikbob/Trello-lesanne/wiki)
