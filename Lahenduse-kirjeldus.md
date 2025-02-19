@@ -1,1 +1,2 @@
 Tarkvara, mis kasutab liikumisandureid ja kaameraid, et optimeerida liiklusvooge ja muuta valgusfooride signaale vastavalt liikluskoormusele. Samuti sisaldab süsteem prioriteetset juhtimist eri ametivõimude sõidukitele.
+[Home](https://github.com/Laikbob/Trello-lesanne/wiki)
