@@ -1,2 +1,2 @@
-Arendada tarkvara, mis optimeerib linnaliiklust, reguleerides valgusfooride ajastust reaalajas ning kasutades andureid ja kaameraid ummikute vähendamiseks.
+Linnaliikluse optimeerimise tarkvara kasutab andureid ja kaameraid, et koguda reaalajas teavet liiklusvoogude ja ummikute kohta, seejärel reguleerib valgusfooride ajastust dünaamiliselt, et tagada sujuvam liiklus. Tarkvara arvestab mitmesuguseid tegureid, nagu liiklusintensiivsus, kellaaeg, ilmastikutingimused ja ürituste toimumine, et kohandada valgusfooride tsüklit ning vähendada liiklusummikuid ja ooteaegu ristmikel.
 [Home](https://github.com/Laikbob/Trello-lesanne/wiki)
