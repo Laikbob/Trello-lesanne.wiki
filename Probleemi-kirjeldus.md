@@ -1,2 +1,2 @@
-Linnaliiklus on tihti ummistunud, mis põhjustab hilinemisi ja tarbetuid saasteaineid. Oluline on leida lahendus, et vähendada ummikuid ja aidata elanikke liikumisvabaduse taastamisel.
+Linnaliikluse ummikud on tõepoolest üks suurimaid väljakutseid, mis mõjutab nii inimeste igapäevaelu kui ka keskkonda. Tihedad liiklusvood mitte ainult ei põhjusta hilinemisi, vaid ka suurendavad saaste taset, kuna sõidukite mootorid töötavad pikemalt madalatel kiirusel või seisavad liiklusummikutes.
 [Home](https://github.com/Laikbob/Trello-lesanne/wiki)
