@@ -1,0 +1,1 @@
+MQTT protokoll andurite ja kaamerate ühendamiseks, et koguda reaalajas liiklusandmeid.
