@@ -28,9 +28,11 @@ Sisestatud andmete põhjal luuakse:
 ## Koodi kirjeldus 📝
 `📧 get_valid_email()`
 Funktsioon küsib kasutajalt e-maili aadressi ja kontrollib, et see sisaldaks @ märki. Kui e-mail on kehtetu, palutakse kasutajal sisestada korrektne e-mail.
+´´´pyton 
 def get_valid_email():
-    while True:
+       while True:
         email = input("Sisestage e-mail: ")
            if "@" in email:
             return email
         print("❌ Vigane e-mail! Palun sisestage korrektne e-mail.")
+´´´
