@@ -36,3 +36,8 @@ def get_valid_email():
             return email
         print("❌ Vigane e-mail! Palun sisestage korrektne e-mail.")
 ´´´
+
+
+
+
+(https://github.com/mariasmolina/IT_organisatsiooni_juhtimine_ja_taristu/wiki/%F0%9F%94%92-Privaatsus-poliitika-generaator)
