@@ -2,7 +2,7 @@ Welcome to the Trello-lesanne wiki!
 
 ## IT organisatsiooni juhtimine ja taristu
 
-Tere tulemast IT organisatsiooni juhtimise ja taristu Wiki lehele!
+Tere tulemast **IT organisatsiooni juhtimise ja taristu** Wiki lehele!
 Siin leiate kogu vajaliku teabe ja materjalid selle aine kohta.
 
 ***
