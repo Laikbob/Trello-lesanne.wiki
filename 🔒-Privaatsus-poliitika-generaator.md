@@ -10,7 +10,7 @@ Seda saab kasutada ettevõtete või veebilehtede jaoks, et hallata andmekaitse j
 ***
 
 
-See [Python skript](https://github.com/mariasmolina/IT_organisatsiooni_juhtimine_ja_taristu/blob/main/privacy_generator.py) küsib kasutajalt järgmisi andmeid:
+See [Python skript](https://github.com/Laikbob/Trello-lesanne/blob/main/privacy_generator.py) küsib kasutajalt järgmisi andmeid:
 
 1. Ettevõtte nimi 🏢
 2. Kontakt-e-mail 📧
