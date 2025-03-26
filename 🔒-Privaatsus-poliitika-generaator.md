@@ -87,3 +87,19 @@ Allpool on näidised, kuidas need failid välja näevad.
 
 ## 1. `Faili privacy_template.json` Näide 📄
 Pilt näitab, kuidas JSON fail välja näeb, kui skript on käivitatud ja andmed on sisestatud.
+![image](https://github.com/user-attachments/assets/100bc396-e372-452a-930a-f8573a601ec5)
+
+JSON faili struktuur:
+```python
+{
+    "company_name": "Teie Ettevõtte Nimi",
+    "contact_email": "kontakt@teietooted.ee",
+    "data_collection": "Kogutakse isikuandmeid, nagu nimi, e-mail ja aadress.",
+    "data_usage": "Andmeid kasutatakse teenuste pakkumiseks ja täiustamiseks.",
+    "data_retention": "Andmeid hoitakse kuni 5 aastat.",
+    "cookies": "Jah"
+}
+```
+## 2. Faili `privacy_policy.html` Näide 📄
+### HTML Leht
+Pilt näitab, kuidas HTML fail välja näeb, kui skript on käivitatud ja andmed on sisestatud.
