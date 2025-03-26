@@ -128,4 +128,7 @@ Pilt näitab, kuidas HTML fail välja näeb, kui skript on käivitatud ja andmed
 </html>
 ```
 🚀 See skript pakub kiiret ja lihtsat lahendust privaatsuspoliitika loomiseks, sobides eriti veebiarendajatele, ettevõtte omanikele ja kõigile, kes soovivad kiiresti luua vastavust privaatsuspoliitika nõuetele.
+
+***
+
 [Home](https://github.com/Laikbob/Trello-lesanne/wiki)
