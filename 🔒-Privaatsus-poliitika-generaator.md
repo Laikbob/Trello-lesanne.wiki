@@ -25,5 +25,12 @@ Sisestatud andmete põhjal luuakse:
     [HTML fail](https://github.com/mariasmolina/IT_organisatsiooni_juhtimine_ja_taristu/blob/main/privacy_policy.html): Privaatsuspoliitika veebilehe jaoks, mis sisaldab kõiki sisestatud andmeid.
 
 ***
-Koodi kirjeldus 📝
-📧 get_valid_email()
+## Koodi kirjeldus 📝
+`📧 get_valid_email()`
+Funktsioon küsib kasutajalt e-maili aadressi ja kontrollib, et see sisaldaks @ märki. Kui e-mail on kehtetu, palutakse kasutajal sisestada korrektne e-mail.
+def get_valid_email():
+    while True:
+        email = input("Sisestage e-mail: ")
+           if "@" in email:
+            return email
+        print("❌ Vigane e-mail! Palun sisestage korrektne e-mail.")
