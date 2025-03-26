@@ -21,8 +21,8 @@ See [Python skript](https://github.com/mariasmolina/IT_organisatsiooni_juhtimine
 
 Sisestatud andmete põhjal luuakse:
 
-* [JSON fail](https://github.com/mariasmolina/IT_organisatsiooni_juhtimine_ja_taristu/blob/main/privacy_template.json) : Struktureeritud salvestus privaatsuspoliitika andmete kohta.
-* [HTML fail](https://github.com/mariasmolina/IT_organisatsiooni_juhtimine_ja_taristu/blob/main/privacy_policy.html) : Privaatsuspoliitika veebilehe jaoks, mis sisaldab kõiki sisestatud andmeid.
+* [JSON fail](https://github.com/Laikbob/Trello-lesanne/blob/main/privacy_template.json) : Struktureeritud salvestus privaatsuspoliitika andmete kohta.
+* [HTML fail](https://github.com/Laikbob/Trello-lesanne/blob/main/privacy_policy.html) : Privaatsuspoliitika veebilehe jaoks, mis sisaldab kõiki sisestatud andmeid.
 
 ***
 ## Koodi kirjeldus 📝
